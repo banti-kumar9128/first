@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">MyWebsite</div>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="content">
+  <h1>About Us</h1>
+
+        
+    <p>I am Vikash Kumar, a passionate web developer and student learning the fundamentals of web development.  
+    I enjoy creating simple and effective web solutions.
+    </p>
+
+    <p>&</p>
+
+  <p>
+    This website is created as a basic static website project.
+    It uses HTML for structure and CSS for  styling.
+  </p>
+</section>
+
+<footer class="footer">
+  <p>© 2025 MyWebsite | All Rights Reserved</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>
